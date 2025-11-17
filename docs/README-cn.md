@@ -138,6 +138,13 @@ PostCSS 可以转化样式到任意语法，不仅仅是 CSS。
 [`sugarss`]:             https://github.com/postcss/sugarss
 [`midas`]:               https://github.com/ben-eb/midas
 
+## 文档
+
+* [核心功能与 API 使用指南](https://github.com/postcss/postcss/blob/main/docs/api-usage-cn.md) - PostCSS 核心 API 的完整中文指南
+* [PostCSS API 文档](https://postcss.org/api/) - 官方 API 参考文档
+* [架构说明](https://github.com/postcss/postcss/blob/main/docs/architecture.md) - PostCSS 内部架构详解
+* [编写插件指南](https://github.com/postcss/postcss/blob/main/docs/writing-a-plugin.md) - 如何开发 PostCSS 插件
+
 ## 文章
 
 * [一些你对 PostCSS 可能产生的误解](http://julian.io/some-things-you-may-think-about-postcss-and-you-might-be-wrong)
